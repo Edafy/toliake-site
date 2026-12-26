@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TOLIAKE — GRC humaine et management collaboratif à Madagascar</title>
+  <meta
+    name="description"
+    content="Plateforme d'apprentissage et mouvement communautaire né dans le Grand Sud de Madagascar : modules courts et humains en GRC et management collaboratif."
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenu-principal">Passer au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">TOLIAKE</a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu-principal"
+        aria-label="Ouvrir le menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="menu-principal" class="site-nav" aria-label="Navigation principale">
+        <a href="index.html" aria-current="page">Accueil</a>
+        <a href="modules.html">Modules</a>
+        <a href="blog.html">Blog</a>
+        <a href="a-propos.html">À propos - Histoire</a>
+        <a href="contacts.html">Contacts</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu-principal">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Grand Sud de Madagascar • Mouvement communautaire</p>
+          <h1>Toliake – La plateforme d’apprentissage : GRC humaine et management collaboratif</h1>
+          <p class="lead">
+            Toliake transforme la relation client et le management collaboratif à Madagascar grâce à
+            des modules courts et humains. Découvrez notre parcours.
+          </p>
+          <div class="actions">
+            <a class="btn btn-primary" href="modules.html">Découvrir les modules</a>
+            <a class="btn btn-secondary" href="contacts.html">Contactez-nous</a>
+          </div>
+        </div>
+
+        <blockquote class="hero-quotes" aria-label="Citations clés">
+          <p>« Une plateforme simple et accessible pour transformer votre relation client et votre management au quotidien. »</p>
+          <p>« Nous croyons qu’une meilleure écoute crée de meilleures entreprises et de meilleures communautés. »</p>
+          <p>« Développez votre intelligence émotionnelle et collaborative, pour des relations plus solides et authentiques. »</p>
+          <p>« Peu importe où vous êtes, apprenez et partagez des pratiques qui mettent l’humain au centre. »</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Contenu principal -->
+    <section class="section">
+      <div class="container cards-grid">
+        <article class="card">
+          <h2>Bienvenue sur Toliake</h2>
+          <p>
+            Née dans le Grand Sud de Madagascar, <strong>Toliake</strong> est plus qu’une simple
+            plateforme de formation : c’est <strong>un mouvement communautaire</strong> qui réinvente
+            la <strong>gestion de la relation client (GRC)</strong> et le
+            <strong>management collaboratif</strong>.
+          </p>
+        </article>
+
+        <article class="card">
+          <h2>Pourquoi Toliake ?</h2>
+          <p>
+            Nous avons conçu Toliake pour répondre à un besoin croissant d’<strong>apprentissage
+            accessible et humain</strong>. Fini les longues formations : place à des
+            <strong>modules courts et pratiques</strong>, accessibles à tous, partout à Madagascar.
+          </p>
+        </article>
+
+        <article class="card">
+          <h2>Un parcours structuré</h2>
+          <p>
+            Notre approche unique se décline en trois étapes : <strong>Découverte, Transformation
+            et Maîtrise</strong>. Chaque étape vous aide à progresser et à ancrer de nouvelles
+            pratiques dans votre quotidien professionnel.
+          </p>
+        </article>
+
+        <article class="card">
+          <h2>Des outils simples et efficaces</h2>
+          <p>
+            Via Google Site, Google Drive et vos réseaux sociaux préférés, vous accédez facilement
+            aux contenus Toliake. Notre interface est pensée pour être <strong>intuitive et
+            inclusive</strong>, même avec une connexion limitée.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Appel à l'action communautaire -->
+    <section class="cta-banner">
+      <div class="container cta-inner">
+        <div>
+          <h2>Rejoignez le mouvement Toliake</h2>
+          <p>
+            Avec Toliake, vous apprenez autrement, vous servez autrement, vous collaborez autrement.
+          </p>
+          <p class="cta-quote">« Faites partie du mouvement qui change la GRC à Madagascar »</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-accent" href="modules.html">Embarquez avec Toliake</a>
+          <a class="btn btn-ghost" href="contacts.html">Contactez-nous</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>TOLIAKE</strong>
+        <p>GRC humaine et management collaboratif à Madagascar.</p>
+      </div>
+
+      <div class="footer-links" aria-label="Liens rapides">
+        <a href="index.html">Accueil</a>
+        <a href="modules.html">Modules</a>
+        <a href="blog.html">Blog</a>
+        <a href="a-propos.html">À propos</a>
+        <a href="contacts.html">Contacts</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector(".nav-toggle");
+    const nav = document.querySelector(".site-nav");
+    if (toggle && nav) {
+      toggle.addEventListener("click", () => {
+        const open = nav.classList.toggle("is-open");
+        toggle.setAttribute("aria-expanded", String(open));
+      });
+    }
+  </script>
+</body>
+</html>
